@@ -1,0 +1,12 @@
+body{
+    background-color: black;
+    color: rgb(209, 228, 228) ;
+}
+h1,h2,h5{
+    text-align: center;
+}
+
+button{
+    padding: 0.2 rem;
+    margin: 0.5em;
+}
